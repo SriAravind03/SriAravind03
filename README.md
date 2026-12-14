@@ -1,185 +1,237 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f2e,100:0d1117&height=160&section=header&text=Sri%20Aravind%20K&fontSize=40&fontColor=70A5FD&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20Graduate%20Student%20%E2%80%A2%20&descSize=14&descColor=8B949E" width="100%"/>
-
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1200&color=70A5FD&center=true&vCenter=true&width=700&lines=M.Sc.+Cybersecurity+%E2%80%94+NFSU+Chennai;Zero+Trust+Architecture+%7C+Threat+Detection+%7C+AI+Security;ISC2+CC+Certified+%7C+Cyberwarfare+Labs+Trained;Building+Secure+Systems+%7C+Chennai%2C+India" alt="Typing SVG" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&pause=900&color=FF3B3B&center=true&vCenter=true&width=820&lines=Cybersecurity+Graduate+Student;Security+Researcher;Building+tools+that+make+threats+visible" alt="Cybersecurity Graduate Student, Security Researcher, Building tools that make threats visible" />
+
+# Sri Aravind K
+
+### Cybersecurity Graduate Student | Security Researcher
+
+<p>
+  <code>STATUS: OPEN TO INTERNSHIPS</code>
+  <code>MODE: LEARN • BUILD • INVESTIGATE</code>
+</p>
+
+<a href="https://github.com/SriAravind03"><img src="https://img.shields.io/badge/GitHub-SriAravind03-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/sri-aravind-73b63123b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-8B0000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://tryhackme.com/p/SriAravind"><img src="https://img.shields.io/badge/TryHackMe-SriAravind-FF3B3B?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>
+<a href="./Sri_Aravind_Cybersecurity_CV.pdf"><img src="https://img.shields.io/badge/Resume-Download-FF3B3B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download resume" /></a>
+
 </div>
-
-<br/>
-
-<div align="center">
-  <a href="https://github.com/SriAravind03">
-    <img src="https://img.shields.io/badge/GitHub-SriAravind03-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="mailto:sriaravindkalirathinam@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=SriAravind03&color=70a5fd&style=for-the-badge&label=Profile+Views"/>
-</div>
-
-<br/>
-
----
-
-## About Me
-
-<img align="right" width="340" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
-
-```python
-class SriAravindK:
-    name        = "Sri Aravind K"
-    location    = "Chennai, India"
-    degree      = "M.Sc. Cybersecurity — NFSU Chennai (2027)"
-
-    focus_areas = [
-        "Zero Trust Architecture",
-        "AI-driven Threat Detection",
-        "Risk Analytics & Behavioural Auth",
-        "Penetration Testing & SOC Operations",
-    ]
-
-    currently_learning = [
-        "Advanced Red Team / Blue Team Ops",
-        "AWS Security Specialty",
-        "SIEM Engineering with Splunk",
-    ]
-
-    @staticmethod
-    def philosophy() -> str:
-        return "Never trust. Always verify. Continuously monitor."
-```
-
-<br clear="right"/>
-
-I am a cybersecurity graduate student at **National Forensic Science University, Chennai**, with hands-on experience building security tools, conducting vulnerability assessments, and simulating SOC workflows. My work sits at the intersection of **applied security engineering and machine learning**.
-
----
-
-## Technical Skills
 
 <table>
 <tr>
-<td valign="top" width="50%">
+<td width="62%" valign="top">
 
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+## `// IDENTITY`
 
-**Frameworks & ML**
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+I am an **M.Sc. Cybersecurity student at National Forensic Sciences University, Chennai**, focused on applied security engineering, explainable AI, vulnerability assessment, and secure access systems.
 
-**Databases**
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+My work is built around a simple operating principle:
+
+> **Never trust. Always verify. Continuously monitor.**
+
+I enjoy taking security ideas out of the textbook and turning them into tools, labs, dashboards, and investigation workflows that people can actually use.
 
 </td>
-<td valign="top" width="50%">
+<td width="38%" valign="top">
 
-**Security Tools**
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=flat-square&logo=nmap&logoColor=white)
+## `// SYSTEM STATUS`
 
-**Cloud & Operating Systems**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+```text
+LOCATION       Chennai, India
+EDUCATION      M.Sc. Cybersecurity
+GRADUATION     2027 expected
+FOCUS          AI Security / Zero Trust
+               VAPT / SOC Workflows
+OPEN TO        Internships
+               Research collaborations
+               Security discussions
+```
 
 </td>
 </tr>
 </table>
 
----
+## `01 / OPERATIONS`
 
-## GitHub Statistics
+```python
+class SriAravindK:
+    name = "Sri Aravind K"
+    role = "Cybersecurity Graduate Student | Security Researcher"
 
-<div align="center">
-  <a href="https://github.com/SriAravind03">
-    <img height="175em" src="https://github-readme-stats.vercel.app/api?username=SriAravind03&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=8"/>
-  </a>
-  <a href="https://github.com/SriAravind03">
-    <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SriAravind03&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=8"/>
-  </a>
-</div>
+    focus_areas = [
+        "Explainable AI for security",
+        "Zero Trust and identity security",
+        "Vulnerability assessment and web security",
+        "Log investigation and threat detection",
+    ]
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=SriAravind03&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=8" alt="GitHub Streak"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SriAravind03&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="98%" alt="Activity Graph"/>
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SriAravind03&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4" alt="Trophies"/>
-</div>
-
----
-
-## Featured Projects
-
-<div align="center">
-
-| Project | Stack | Description |
-|:--------|:-----:|:------------|
-| [**Zero Trust Architecture Simulation Tool**](https://github.com/SriAravind03) | `Python` `Flask` `SQLite` | Full-featured Zero Trust security platform with SOC-style dashboard, risk-based authentication, geo-anomaly detection, device profiling, and user lifecycle management (create / alter / revoke) |
-| [**Phishing Attack Simulation & Awareness Platform**](https://github.com/SriAravind03) | `Python` `Flask` `HTML/CSS` | Educational web-based phishing simulator covering real-world attack vectors; includes fake login simulations and user-behaviour tracking for defensive security training |
-| [**Accident Severity Prediction — ML**](https://github.com/SriAravind03) | `Python` `Scikit-learn` `Flask` | End-to-end ML pipeline with data cleaning, feature engineering, classification modelling, and an interactive Flask deployment for real-time severity prediction |
-| **Hybrid Encryption Tool** | `Python` `C` | Combines symmetric and asymmetric cryptographic techniques for robust, layered data-transfer security |
-| **Auto Aadhaar Dataset Societal Intelligence System** | `Python` `ML` | Automated intelligence system for processing and deriving societal insights from Aadhaar-structured datasets |
-
-</div>
-
----
-
-## Practical Exposure
-
-- Conducted **static and dynamic malware analysis** in isolated virtual lab environments
-- Performed **vulnerability scanning and penetration testing** using Nmap, Metasploit, and Burp Suite
-- Simulated **SOC workflows** including SIEM log monitoring, alert triage, and risk assessment
-- Completed industry job simulations with **TCS** and **Deloitte** as a Cybersecurity Analyst
-
----
-
-## Education
-
-<div align="center">
-
-| Degree | Institution | Period | Specialisation |
-|:-------|:------------|:------:|:---------------|
-| **M.Sc. Cybersecurity** | National Forensic Science University, Chennai | 2025 – 2027 *(Expected)* | AI in Cybersecurity · Advanced Network Security · Cloud Security · Zero Trust & Risk Analytics |
-| **B.Sc. Software Systems** | Sri Krishna Arts and Science College, Coimbatore | 2022 – 2025 | Data Structures & Algorithms · Operating Systems · Database Systems · Full-Stack Development |
-
-</div>
-
----
-
-## Research Interests
-
-```
-Zero Trust Architecture      →  BeyondCorp · Micro-segmentation · ZTNA Policy Engines
-AI-driven Cybersecurity      →  Anomaly Detection · Behavioural Authentication · ML Threat Models
-Risk Analytics               →  Contextual Access Control · Scoring Frameworks · Incident Prediction
-Secure Cloud Architecture    →  AWS Security Specialty · Azure Sentinel · Identity & Access Management
-Red / Blue Team Operations   →  Active Directory Attacks · Web App Pentesting · SOC Playbooks
+    currently_learning = [
+        "Advanced red team / blue team operations",
+        "Cloud security with AWS and Azure",
+        "API security and SOC investigation workflows",
+    ]
 ```
 
----
+## `02 / FEATURED CASE FILE`
+
+<table>
+<tr>
+<td width="66%" valign="top">
+
+### Xray-Guard.v1
+
+`Explainable Baggage X-ray Screening`
+
+An AI decision-support system that detects prohibited items in baggage X-ray images using **YOLO**, trained on the **OPIXray** dataset. Grad-CAM explanations make the model's flagging behaviour easier for operators to inspect, while a Streamlit interface turns the pipeline into a usable security tool.
+
+<a href="https://github.com/SriAravind03/Xray-Guard.v1"><img src="https://img.shields.io/badge/OPEN_CASE_FILE-FF3B3B?style=for-the-badge&logo=github&logoColor=white" alt="Open Xray-Guard.v1 repository" /></a>
+
+</td>
+<td width="34%" valign="top">
+
+```text
+INPUT
+  X-ray image
+     │
+     ▼
+DETECTION
+  YOLO model
+     │
+     ▼
+EXPLANATION
+  Grad-CAM heatmap
+     │
+     ▼
+DECISION SUPPORT
+  Streamlit console
+```
+
+</td>
+</tr>
+</table>
+
+## `03 / ACTIVE PROJECTS`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [CyberGuard-AI](https://github.com/SriAravind03/CyberGuard-AI)
+
+An AI-powered cybersecurity project focused on detecting and flagging security threats.
+
+`Python` `AI` `Threat Detection`
+
+</td>
+<td width="50%" valign="top">
+
+### [VulnSight](https://github.com/SriAravind03/VulnSight)
+
+A Python-based vulnerability assessment and security analysis tool with project setup and dependency-checking components.
+
+`Python` `VAPT` `Security Analysis`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [AI-Log-Investigation-System](https://github.com/SriAravind03/AI-Log-Investigation-System)
+
+An AI-assisted system for analysing security logs and structuring findings for incident investigation and reporting.
+
+`Python` `AI` `Log Analysis`
+
+</td>
+<td width="50%" valign="top">
+
+### [ZeroTrust](https://github.com/SriAravind03/ZeroTrust)
+
+A Flask-based project exploring Zero Trust access concepts through identity, authentication, and contextual security workflows.
+
+`Python` `Flask` `SQLite` `Zero Trust`
+
+</td>
+</tr>
+</table>
+
+## `04 / SECURITY STACK`
+
+| Domain | Toolkit |
+|---|---|
+| **Languages** | Python · C · C++ · Java · Kotlin · JavaScript · HTML · CSS |
+| **Security** | Vulnerability Assessment · Web Application Security · Authentication · Access Control · Zero Trust · Cryptography · Phishing Awareness · Log Analysis |
+| **Frameworks & Data** | Flask · Streamlit · SQLite · Power BI · Tableau |
+| **Cloud & AI** | AWS · Microsoft Azure · Machine Learning · MLOps Fundamentals · YOLO · Grad-CAM |
+| **Platforms** | Kali Linux · Linux · Windows · Git · GitHub · VS Code |
+
+## `05 / FIELD NOTES`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Security milestones
+
+- Ranked in the **top 25 of 222 teams** at the Kaalchakra CTF, NFSU Goa Campus, 2026.
+- Completed API security learning covering API penetration testing, API security fundamentals, and the OWASP API Security Top 10.
+- Completed CyberWarFare Labs tracks including Web-RTA, AD-RTS, C3SA, and BTF.
+- Completed the TCS Cybersecurity Analyst job simulation.
+
+</td>
+<td width="50%" valign="top">
+
+### Research and service
+
+- Data Visualization Intern at **IBACUS TECH**, creating Power BI and Tableau dashboards.
+- Presented a paper on blockchain at the 11th National Conference on Intelligent Computing.
+- Presented a game-development poster at the same conference.
+- NSS Volunteer at NFSU Chennai Campus.
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>Training and certifications</b></summary>
+
+<br />
+
+`Cisco` Introduction to Cybersecurity · `AWS` Cloud Practitioner Essentials · `Tech Mahindra Foundation` Cybersecurity · `Coursera` Core Java, AWS, Microsoft Azure, Cloud Native, MLOps · `Oracle University / NASSCOM` Java Development on Oracle Cloud · `IIT Bombay` C/C++ Spoken Tutorial · `NPTEL` Developing Soft Skills and Personality
+
+</details>
+
+## `06 / TELEMETRY`
 
 <div align="center">
-  <sub>Open to internships, research collaborations, and cybersecurity discussions.</sub><br/>
-  <a href="mailto:sriaravindkalirathinam@gmail.com">
-    <img src="https://img.shields.io/badge/Get%20in%20Touch-sriaravindkalirathinam%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white"/>
-  </a>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=SriAravind03&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF3B3B&icon_color=FF3B3B&text_color=F0F0F0&include_all_commits=true" alt="Sri Aravind's GitHub statistics" />
+<img height="165" src="https://streak-stats.demolab.com?user=SriAravind03&theme=dark&hide_border=true&background=0D1117&ring=FF3B3B&fire=FF3B3B&currStreakLabel=FF3B3B" alt="Sri Aravind's GitHub streak" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f2e,100:0d1117&height=120&section=footer&animation=fadeIn" width="100%"/>
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SriAravind03&bg_color=0D1117&color=F0F0F0&line=FF3B3B&point=FFFFFF&area=true&hide_border=true" alt="Sri Aravind's GitHub activity graph" />
+</div>
+
+## `07 / BEYOND THE TERMINAL`
+
+When I am not investigating systems, I spend time **gaming** and contributing through **volunteering**. Both keep the same skills active: curiosity, persistence, teamwork, and attention to detail.
+
+## `08 / OPEN CHANNEL`
+
+<div align="center">
+
+**Looking for cybersecurity internships, research collaborations, and meaningful security conversations.**
+
+<a href="mailto:sriaravindkalirathinam@gmail.com"><img src="https://img.shields.io/badge/EMAIL-sriaravindkalirathinam%40gmail.com-8B0000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Sri Aravind" /></a>
+<a href="https://www.linkedin.com/in/sri-aravind-73b63123b/"><img src="https://img.shields.io/badge/LINKEDIN-8B0000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
+<a href="https://tryhackme.com/p/SriAravind"><img src="https://img.shields.io/badge/TRYHACKME-FF3B3B?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe profile" /></a>
+<a href="./Sri_Aravind_Cybersecurity_CV.pdf"><img src="https://img.shields.io/badge/READ_THE_FULL_CV-FF3B3B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Read the full CV" /></a>
+
+</div>
+
+<div align="center">
+
+<sub><code>ACCESS GRANTED // SRIARAVIND03 // CHENNAI, INDIA</code></sub>
+
+</div>
