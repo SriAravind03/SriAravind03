@@ -12,12 +12,12 @@ Two logins shared a source IP. In my synthetic investigation **IR-026**, the log
 
 ## Selected projects
 
-<a href="https://github.com/SriAravind03/AI-Log-Investigation-System"><img width="49%" alt="LogLens dashboard with a sample investigation" src="https://raw.githubusercontent.com/SriAravind03/AI-Log-Investigation-System/main/docs/dashboard.png"></a>
+<a href="https://raw.githubusercontent.com/SriAravind03/AI-Log-Investigation-System/abe0cc87505007ffa294968920f26441c01355e9/docs/dashboard.png"><img width="49%" alt="LogLens 2.0 dashboard for the AI Log Investigation System showing 230 synthetic events, 19 alerts and 11 critical events" src="https://raw.githubusercontent.com/SriAravind03/AI-Log-Investigation-System/abe0cc87505007ffa294968920f26441c01355e9/docs/dashboard.png"></a>
 <a href="https://github.com/SriAravind03/ClickRescue"><img width="49%" alt="ClickRescue recovery plan" src="https://raw.githubusercontent.com/SriAravind03/ClickRescue/main/ClickRescue/HACKATHON/media/03-recovery-plan.png"></a>
 
 | Project | What you can try |
 | --- | --- |
-| [LogLens](https://github.com/SriAravind03/AI-Log-Investigation-System) | Explore 230 sample events and trace a score back to the original log. |
+| [LogLens 2.0](https://github.com/SriAravind03/AI-Log-Investigation-System) | See how eight failed attempts and an Isolation Forest flag gave [one sign-in a risk score of 100/100](https://sriaravind03.github.io/assets/loglens-event.png). [Read the sample report (PDF)](https://sriaravind03.github.io/assets/loglens-report.pdf). |
 | [SOC Home Lab](https://github.com/SriAravind03/SOC-Home-lab) | Compare login alerts with endpoint events and packet headers in an offline lab. |
 | [ZeroTrust](https://github.com/SriAravind03/ZeroTrust) | Follow identity, device and policy checks before a user gets access. |
 | [CyberGuard AI](https://github.com/SriAravind03/CyberGuard-AI) | Review security documents, take quizzes and track progress. |
