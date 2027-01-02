@@ -15,6 +15,9 @@ Two logins shared a source IP. In my synthetic investigation **IR-026**, the log
 <a href="https://raw.githubusercontent.com/SriAravind03/AI-Log-Investigation-System/abe0cc87505007ffa294968920f26441c01355e9/docs/dashboard.png"><img width="49%" alt="LogLens 2.0 dashboard for the AI Log Investigation System showing 230 synthetic events, 19 alerts and 11 critical events" src="https://raw.githubusercontent.com/SriAravind03/AI-Log-Investigation-System/abe0cc87505007ffa294968920f26441c01355e9/docs/dashboard.png"></a>
 <a href="https://github.com/SriAravind03/ClickRescue"><img width="49%" alt="ClickRescue recovery plan" src="https://raw.githubusercontent.com/SriAravind03/ClickRescue/main/ClickRescue/HACKATHON/media/03-recovery-plan.png"></a>
 
+<a href="https://raw.githubusercontent.com/SriAravind03/SriAravind03/main/assets/cyberguard-dashboard.png"><img width="49%" alt="CyberGuard AI dashboard showing workspace activity, three completed quizzes and security tools" src="assets/cyberguard-dashboard.png"></a>
+<a href="https://raw.githubusercontent.com/SriAravind03/SriAravind03/main/assets/slopguard-dashboard.png"><img width="49%" alt="SlopGuard AI dashboard showing two sample text analyses, their quality scores and recent activity" src="assets/slopguard-dashboard.png"></a>
+
 | Project | What you can try |
 | --- | --- |
 | [LogLens 2.0](https://github.com/SriAravind03/AI-Log-Investigation-System) | See how eight failed attempts and an Isolation Forest flag gave [one sign-in a risk score of 100/100](https://sriaravind03.github.io/assets/loglens-event.png). [Read the sample report (PDF)](https://sriaravind03.github.io/assets/loglens-report.pdf). |
